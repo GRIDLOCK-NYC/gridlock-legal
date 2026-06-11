@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Gridlock NYC</title>
+<meta name="description" content="Gridlock NYC privacy policy: what data the app collects, where it is stored, and your rights.">
+<style>
+  :root {
+    --bg: #0A0A0F;
+    --surface: #141420;
+    --text: #F5F5F5;
+    --text-secondary: #8A8A9E;
+    --gold: #FFCA28;
+    --border: rgba(255, 255, 255, 0.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  .wordmark {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+  .wordmark svg { margin: 1px 2px 0; }
+  h1 {
+    font-size: 32px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 0 0 8px;
+  }
+  .effective {
+    color: var(--text-secondary);
+    margin: 0 0 32px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--gold);
+    margin: 40px 0 12px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  p, li { color: var(--text); }
+  ul { padding-left: 22px; margin: 12px 0; }
+  li { margin: 6px 0; }
+  a { color: var(--gold); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="wordmark">GRIDL<svg width="15" height="13" viewBox="0 0 100 86" aria-hidden="true"><polygon points="25,0 75,0 100,43 75,86 25,86 0,43" fill="#FFCA28"/></svg>CK</div>
+
+  <h1>Privacy Policy</h1>
+  <p class="effective">Effective date: June 9, 2026</p>
+
+  <p>Gridlock NYC ("Gridlock," "we," "us") is a game about exploring New York City on foot. This policy describes what data Gridlock collects, where it is stored, and your rights.</p>
+
+  <h2>What stays on your device</h2>
+  <p>Gridlock is designed so your detailed outing history is stored on your iPhone. This includes:</p>
+  <ul>
+    <li>Your personal explored-hex history and visit timestamps</li>
+    <li>Your outing log: dates, distance, and new hexes per outing</li>
+    <li>Daily anti-cheat counters derived from motion checks</li>
+  </ul>
+  <p>Raw GPS coordinates and raw motion samples are processed on this device during active outings and are not kept anywhere: Gridlock does not store or upload raw GPS routes, raw motion samples, or your per-outing movement path. This local data is stored in the app's private sandbox and is removed from the device when you delete local data or uninstall the app.</p>
+
+  <h2>What we receive</h2>
+  <p>Cloud-enabled builds create a Supabase account, which may be anonymous or linked to Sign in with Apple. We receive:</p>
+  <ul>
+    <li>Account ID and, if you use Sign in with Apple, the email/name Apple shares</li>
+    <li>Aggregate gameplay stats such as total hexes, borough totals, streaks, daily counts, and total distance on foot</li>
+    <li>Your display name, if you set one, and your chosen home neighborhood</li>
+    <li>Weekly neighborhood contribution counts if you opt into team contributions</li>
+    <li>While you are on an outing, coarse "walking now" pings (borough and neighborhood only, never coordinates) that update shared live counters, plus a per-account rate-limit timestamp that clears within minutes</li>
+    <li>Anonymous community coverage rows: H3 hex ID, neighborhood, borough, and first-lit time, stored without a user ID, plus an hourly count of how many hexes your account uploaded (an anti-abuse measure that stores no location)</li>
+    <li>Optional bug reports and hex-removal requests you submit, including the text you enter</li>
+  </ul>
+  <p>We do not intentionally receive your raw GPS coordinates, movement route, or per-outing timeline.</p>
+
+  <h2>Motion and pedometer data</h2>
+  <p>Gridlock uses iOS Core Motion (CMMotionActivity and CMPedometer) to verify that progress comes from real on-foot movement. This data is processed entirely on-device for anti-cheat validation and is never transmitted to any server, sold, shared with third parties, or used for advertising, marketing, analytics, or tracking.</p>
+
+  <h2>Location permission</h2>
+  <p>Gridlock uses location during active outings to light up hexes. If you grant background location, tracking can continue while your iPhone is locked or in your pocket. You can revoke location access at any time in iOS Settings. Some account and community features use derived counts from explored hexes and coarse presence pings (borough and neighborhood), but never raw GPS routes.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+    <li>Supabase — authentication, account storage, aggregate stats, community coverage, bug reports, and moderation requests. See <a href="https://supabase.com/privacy">supabase.com/privacy</a>.</li>
+    <li>Apple Sign-In — optional account authentication. We receive only the information Apple shares per your Apple ID settings.</li>
+    <li>Apple system services — local notifications and Live Activities when you enable those features.</li>
+    <li>Gridlock map tiles — map rendering. Tile requests contain standard HTTP headers such as IP address and user agent, and the requested tile coordinates indicate the general map area you are viewing. Map data uses OpenMapTiles-compatible tiles derived from © OpenStreetMap contributors, licensed under ODbL. Full license at <a href="https://www.openstreetmap.org/copyright">openstreetmap.org/copyright</a></li>
+    <li>OpenFreeMap — map glyph (font) resources. Glyph requests contain standard HTTP headers such as IP address and user agent and include no location data.</li>
+  </ul>
+
+  <h2>Data retention</h2>
+  <p>On-device data persists until you delete it in Settings or uninstall the app. Account-linked server data is retained while your account exists and is removed when account deletion completes. Anonymous community coverage and feed rollups may remain after account deletion because they are not tied to your account. Short-lived live-presence counters expire automatically.</p>
+
+  <h2>Children</h2>
+  <p>Gridlock is not directed at children under 13. We do not knowingly collect data from children under 13.</p>
+
+  <h2>Your rights</h2>
+  <p>You can:</p>
+  <ul>
+    <li>Delete local data at any time from Settings</li>
+    <li>Request account and account-linked server data deletion from Settings</li>
+    <li>Revoke location permission at any time in iOS Settings</li>
+    <li>Opt out of neighborhood team contributions</li>
+    <li>Avoid optional submissions such as bug reports or hex-removal notes</li>
+  </ul>
+  <p>For questions or data requests, contact <a href="mailto:privacy@gridlock-nyc.com">privacy@gridlock-nyc.com</a>.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy. Material changes will be communicated through the app. Continued use after changes constitutes acceptance.</p>
+
+  <footer>Gridlock NYC · <a href="mailto:privacy@gridlock-nyc.com">privacy@gridlock-nyc.com</a></footer>
+</main>
+</body>
+</html>
